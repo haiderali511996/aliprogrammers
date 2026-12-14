@@ -59,7 +59,7 @@ export default function FlowField() {
           const near = Math.max(0, 1 - d / reach);
           const a = Math.atan2(dy, dx) + Math.sin(t / 1400 + i * 0.35 + j * 0.3) * 0.35 * (1 - near);
           const len = 3 + near * 9;
-          ctx.strokeStyle = near > 0.42 ? "#ff4b1f" : `rgba(242,238,230,${0.16 + near * 0.8})`;
+          ctx.strokeStyle = near > 0.42 ? "#a9cf14" : `rgba(245,246,239,${0.16 + near * 0.8})`;
           ctx.lineWidth = 1.1 + near * 1.5;
           ctx.beginPath();
           ctx.moveTo(x - Math.cos(a) * len, y - Math.sin(a) * len);

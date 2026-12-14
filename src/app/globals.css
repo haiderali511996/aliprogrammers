@@ -1,16 +1,18 @@
 /* ---------------------------------------------------------------
    Ali Programmers — design system
-   Paper, ink and one hot colour. Big type, thin rules, real grid.
+   Paper, ink and the logo green. Big type, thin rules, real grid.
 ---------------------------------------------------------------- */
 
 :root {
-  --paper: #f2eee6;
-  --paper-2: #e7e1d4;
-  --ink: #0e0e0c;
-  --ink-2: #1c1c19;
-  --mute: #6b675e;
-  --hot: #ff4b1f;
-  --rule: rgba(14, 14, 12, 0.16);
+  --paper: #f5f6ef;
+  --paper-2: #e8ebdc;
+  --ink: #0d100a;
+  --ink-2: #171a13;
+  --mute: #62675a;
+  --hot: #87a704;
+  --hot-deep: #5d7400;
+  --hot-bright: #a9cf14;
+  --rule: rgba(13, 16, 10, 0.16);
 
   --sans: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   --serif: var(--font-serif), "Times New Roman", serif;
@@ -298,26 +300,22 @@ main {
   font-weight: 600;
   letter-spacing: -0.03em;
 }
+.logo b {
+  font-weight: 700;
+  color: var(--hot-deep);
+}
 .logo em {
   font-size: 1.2em;
-  margin-left: 0.08em;
+  margin-left: 0.12em;
 }
 .logo__mark {
-  display: grid;
-  place-items: center;
-  width: 1.7rem;
-  height: 1.7rem;
-  background: var(--ink);
+  display: block;
+  width: auto;
+  height: 2.9rem;
+  transition: transform 0.6s var(--ease);
 }
-.logo__mark i {
-  width: 0.7rem;
-  height: 0.7rem;
-  border-radius: 50%;
-  background: var(--hot);
-  transition: transform 0.5s var(--ease);
-}
-.logo:hover .logo__mark i {
-  transform: scale(1.55);
+.logo:hover .logo__mark {
+  transform: translateY(-2px) rotate(-3deg);
 }
 
 .header__nav {
@@ -424,7 +422,7 @@ main {
   font-size: 0.7rem;
   font-weight: 400;
   letter-spacing: 0;
-  color: var(--hot);
+  color: var(--hot-deep);
   vertical-align: top;
 }
 .menu__mail {
@@ -585,8 +583,8 @@ main {
   padding-top: 0;
 }
 .section--ink {
-  --rule: rgba(242, 238, 230, 0.2);
-  --mute: #a39f94;
+  --rule: rgba(245, 246, 239, 0.2);
+  --mute: #9aa08e;
   background: var(--ink);
   color: var(--paper);
 }
@@ -698,7 +696,7 @@ main {
   transform: rotate(0);
 }
 .row.is-open .row__no {
-  color: var(--hot);
+  color: var(--hot-deep);
 }
 @media (hover: hover) {
   .row__head:hover {
@@ -754,7 +752,7 @@ main {
 .row__list li::before {
   content: "→";
   margin-right: 0.6em;
-  color: var(--hot);
+  color: var(--hot-deep);
 }
 .row__inner .chips {
   grid-column: 2 / 4;
@@ -971,7 +969,7 @@ main {
 /* ---------- footer ---------- */
 
 .footer {
-  --rule: rgba(242, 238, 230, 0.2);
+  --rule: rgba(245, 246, 239, 0.2);
   padding-top: clamp(3rem, 7vw, 6rem);
   background: var(--ink);
   color: var(--paper);
@@ -999,7 +997,7 @@ main {
 }
 .footer__cols .label {
   margin-bottom: 1rem;
-  color: #a39f94;
+  color: #9aa08e;
 }
 .footer__cols li {
   padding: 0.2em 0;
@@ -1013,13 +1011,20 @@ main {
   background-size: 100% 1.5px;
 }
 .footer__word {
-  margin: clamp(2rem, 6vw, 5rem) 0 0 -0.05em;
-  font-size: 12.6vw;
+  margin: clamp(2rem, 6vw, 5rem) 0 0 0;
+  font-size: 11.6vw;
   font-weight: 600;
-  line-height: 0.8;
+  line-height: 1;
   letter-spacing: -0.06em;
   white-space: nowrap;
   user-select: none;
+}
+.footer__word img {
+  display: inline-block;
+  width: auto;
+  height: 1.15em;
+  margin-right: 0.12em;
+  vertical-align: -0.2em;
 }
 .footer__word em {
   color: var(--hot);
@@ -1037,7 +1042,7 @@ main {
   font-size: 0.7rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #a39f94;
+  color: #9aa08e;
 }
 
 /* ---------- inner pages ---------- */
@@ -1230,7 +1235,7 @@ main {
   resize: vertical;
 }
 .fld ::placeholder {
-  color: rgba(14, 14, 12, 0.28);
+  color: rgba(13, 16, 10, 0.28);
 }
 .form__foot {
   display: flex;
@@ -1273,7 +1278,7 @@ main {
   content: "0" counter(n);
   font-family: var(--mono);
   font-size: 0.7rem;
-  color: var(--hot);
+  color: var(--hot-deep);
   padding-top: 0.3em;
 }
 .contact__side ul li {

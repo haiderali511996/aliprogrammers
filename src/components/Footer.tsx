@@ -44,6 +44,8 @@ export default function Footer() {
           </div>
         </div>
         <p className="footer__word" aria-hidden="true">
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static SVG */}
+          <img src="/brand/mark/mark-green.svg" alt="" />
           Ali<em>Programmers</em>
         </p>
         <div className="footer__base">

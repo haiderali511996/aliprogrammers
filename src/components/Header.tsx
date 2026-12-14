@@ -31,11 +31,12 @@ export default function Header() {
     <header className={`header${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
       <div className="header__bar wrap">
         <Link href="/" className="logo" onClick={() => setOpen(false)} aria-label={`${site.name} home`}>
-          <span className="logo__mark" aria-hidden="true">
-            <i />
-          </span>
+          {/* transparent mark, no background box */}
+          {/* eslint-disable-next-line @next/next/no-img-element -- small static SVG */}
+          <img className="logo__mark" src="/brand/mark/mark-green.svg" alt="" width={36} height={87} />
           <span className="logo__text">
-            Ali<em>Programmers</em>
+            <b>Ali</b>
+            <em>Programmers</em>
           </span>
         </Link>
 

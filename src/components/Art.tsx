@@ -2,9 +2,9 @@ import type { Project } from "@/content/site";
 
 /** Abstract cover art drawn in SVG, one composition per project. */
 export default function Art({ variant }: { variant: Project["art"] }) {
-  const paper = "#f2eee6";
-  const ink = "#0e0e0c";
-  const hot = "#ff4b1f";
+  const paper = "#f5f6ef";
+  const ink = "#0d100a";
+  const hot = "#87a704";
 
   return (
     <svg className="art" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
@@ -37,7 +37,7 @@ export default function Art({ variant }: { variant: Project["art"] }) {
       )}
       {variant === "arcs" && (
         <>
-          <rect width="400" height="300" fill="#1c1c19" />
+          <rect width="400" height="300" fill="#171a13" />
           {[0, 1, 2, 3, 4].map((i) => (
             <path
               key={i}
@@ -52,7 +52,7 @@ export default function Art({ variant }: { variant: Project["art"] }) {
       )}
       {variant === "grid" && (
         <>
-          <rect width="400" height="300" fill="#d9d3c5" />
+          <rect width="400" height="300" fill="#dde1cf" />
           {Array.from({ length: 48 }, (_, k) => {
             const c = k % 8;
             const r = Math.floor(k / 8);
