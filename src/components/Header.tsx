@@ -1,0 +1,87 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import { nav, site } from "@/content/site";
+
+export default function Header() {
+  const pathname = usePathname();
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = open ? "hidden" : "";
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  return (
+    <header className={`header${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
+      <div className="header__bar wrap">
+        <Link href="/" className="logo" onClick={() => setOpen(false)} aria-label={`${site.name} home`}>
+          <span className="logo__mark" aria-hidden="true">
+            <i />
+          </span>
+          <span className="logo__text">
+            Ali<em>Programmers</em>
+          </span>
+        </Link>
+
+        <nav className="header__nav" aria-label="Main">
+          {nav.map((item, i) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="navlink"
+              aria-current={pathname.startsWith(item.href) ? "page" : undefined}
+            >
+              <sup>{String(i + 1).padStart(2, "0")}</sup>
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <Link href="/contact" className="btn btn--small header__cta">
+          Start a project
+        </Link>
+
+        <button
+          type="button"
+          className="burger"
+          aria-expanded={open}
+          aria-controls="mobile-menu"
+          onClick={() => setOpen((v) => !v)}
+        >
+          <span>{open ? "Close" : "Menu"}</span>
+          <i aria-hidden="true" />
+        </button>
+      </div>
+
+      <div id="mobile-menu" className="menu" hidden={!open}>
+        <nav className="menu__nav wrap" aria-label="Mobile">
+          {nav.map((item, i) => (
+            <Link key={item.href} href={item.href} onClick={() => setOpen(false)} style={{ "--i": i } as React.CSSProperties}>
+              <sup>{String(i + 1).padStart(2, "0")}</sup>
+              {item.label}
+            </Link>
+          ))}
+          <a className="menu__mail" href={`mailto:${site.email}`}>
+            {site.email}
+          </a>
+        </nav>
+      </div>
+    </header>
+  );
+}
