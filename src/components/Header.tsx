@@ -3,9 +3,9 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { nav, site } from "@/content/site";
+import { nav } from "@/lib/nav";
 
-export default function Header() {
+export default function Header({ name, email }: { name: string; email: string }) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -30,7 +30,7 @@ export default function Header() {
   return (
     <header className={`header${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
       <div className="header__bar wrap">
-        <Link href="/" className="logo" onClick={() => setOpen(false)} aria-label={`${site.name} home`}>
+        <Link href="/" className="logo" onClick={() => setOpen(false)} aria-label={`${name} home`}>
           {/* transparent mark, no background box */}
           {/* eslint-disable-next-line @next/next/no-img-element -- small static SVG */}
           <img className="logo__mark" src="/brand/mark/mark-green.svg" alt="" width={36} height={87} />
@@ -55,7 +55,7 @@ export default function Header() {
         </nav>
 
         <Link href="/contact" className="btn btn--small header__cta">
-          Start a project
+          Get a quote
         </Link>
 
         <button
@@ -78,8 +78,8 @@ export default function Header() {
               {item.label}
             </Link>
           ))}
-          <a className="menu__mail" href={`mailto:${site.email}`}>
-            {site.email}
+          <a className="menu__mail" href={`mailto:${email}`}>
+            {email}
           </a>
         </nav>
       </div>

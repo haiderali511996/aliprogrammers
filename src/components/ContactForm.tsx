@@ -1,14 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { projectTypes, site } from "@/content/site";
 
 /**
  * Opens the visitor's email app with the message filled in.
  * Swap `onSubmit` for a server action or form service when one is chosen.
  */
-export default function ContactForm() {
-  const [type, setType] = useState(projectTypes[0]);
+export default function ContactForm({ email, projectTypes }: { email: string; projectTypes: string[] }) {
+  const [type, setType] = useState(projectTypes[0] ?? "");
   const [sent, setSent] = useState(false);
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
@@ -16,7 +15,7 @@ export default function ContactForm() {
     const f = new FormData(e.currentTarget);
     const subject = `New project: ${type} — ${f.get("name")}`;
     const body = `${f.get("message")}\n\n—\n${f.get("name")}\n${f.get("email")}\n${f.get("company") || ""}`;
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSent(true);
   };
 
@@ -60,7 +59,7 @@ export default function ContactForm() {
         <p role="status">
           {sent
             ? "Your email app should now be open with the message ready to send."
-            : `Or write directly to ${site.email}`}
+            : `Or write directly to ${email}`}
         </p>
       </div>
     </form>

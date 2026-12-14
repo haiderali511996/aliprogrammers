@@ -1,0 +1,285 @@
+{
+  "settings": {
+    "name": "Ali Programmers",
+    "tagline": "Web & app development",
+    "url": "https://aliprogrammers.com",
+    "description": "We pride ourselves on delivering exceptional web development solutions tailored to your unique needs.",
+    "email": "info@aliprogrammers.com",
+    "phones": [
+      "+1 510 5569 496",
+      "+92 334 4592597"
+    ],
+    "addresses": [
+      {
+        "label": "USA",
+        "address": "311 Arbour Garden Avenue, Las Vegas, NV 89148, USA"
+      },
+      {
+        "label": "Pakistan",
+        "address": "170B Muhafiz Town, Defence Road, Lahore"
+      }
+    ],
+    "socials": [
+      {
+        "label": "LinkedIn",
+        "href": ""
+      }
+    ],
+    "copyright": "Ali Programmers"
+  },
+  "seo": {
+    "home": {
+      "title": "Ali Programmers — Web & app development",
+      "description": "Web development, app development, WordPress, SEO and digital marketing. Exceptional web development solutions tailored to your unique needs."
+    },
+    "about": {
+      "title": "About us",
+      "description": "Our mission, our vision and the numbers behind Ali Programmers."
+    },
+    "team": {
+      "title": "Our team",
+      "description": "A dedicated team of tech enthusiasts, innovators and problem solvers."
+    },
+    "expertise": {
+      "title": "Expertise",
+      "description": "PHP, Laravel, WordPress, Magento, Drupal, Joomla, Python and more: completely customizable, high-quality, robust websites."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Web design, web development, medical billing, SEO/SMO, project maintenance and social networking portals."
+    },
+    "portfolio": {
+      "title": "Our portfolio",
+      "description": "A selection of products and websites from our gallery."
+    },
+    "blog": {
+      "title": "Blog",
+      "description": "Articles on web development from the Ali Programmers team."
+    },
+    "contact": {
+      "title": "Contact us",
+      "description": "Have a question? Contact Ali Programmers in Las Vegas or Lahore."
+    }
+  },
+  "home": {
+    "hero": {
+      "kicker": "Web & app development",
+      "titleLine1": "Optimal development",
+      "titleLine2": "strategies for *success*",
+      "text": "We pride ourselves on delivering exceptional web development solutions tailored to your unique needs.",
+      "primaryButton": "Get a free quote",
+      "secondaryButton": "Explore our work"
+    },
+    "marquee": [
+      "Web Development",
+      "App Development",
+      "Digital Marketing",
+      "SEO",
+      "WordPress"
+    ],
+    "intro": {
+      "label": "Smartly coded & maintained",
+      "text": "Elevate your online presence with our expert *web development* services. Harness the power of targeted advertising with our SEO, and stand out in the crowded digital landscape with our strategic digital marketing solutions."
+    },
+    "servicesHeading": "Our *services*",
+    "portfolioHeading": "Our product *gallery*",
+    "statsHeading": "In *numbers*",
+    "testimonialsHeading": "What our customers *say*",
+    "blogHeading": "Recent blog *posts*",
+    "teamHeading": "Meet our *team*"
+  },
+  "services": {
+    "heading": "Web design & *development*",
+    "lead": "Our Web Design & Development Services combine creativity and technology to craft visually stunning, user-friendly websites that drive results. From responsive designs to seamless functionality, we deliver tailored solutions that align with your brand's identity.",
+    "items": [
+      {
+        "title": "Web Design Solutions",
+        "text": "We create modern, responsive, and user-friendly website designs that help your business stand out online."
+      },
+      {
+        "title": "Web Development Solutions",
+        "text": "We build fast, secure, and scalable websites with clean code and smooth functionality."
+      },
+      {
+        "title": "Medical Billing Services",
+        "text": "We provide reliable medical billing solutions, including claim submission, payment tracking, denial management, and revenue cycle support for healthcare providers."
+      },
+      {
+        "title": "SEO/SMO Solutions",
+        "text": "We improve your online visibility through search engine optimization and social media marketing strategies."
+      },
+      {
+        "title": "Project Maintenance",
+        "text": "We provide ongoing support, updates, bug fixes, and maintenance to keep your project running smoothly."
+      },
+      {
+        "title": "Social Networking Portal",
+        "text": "We develop custom social networking portals with user profiles, messaging, feeds, and community features."
+      }
+    ]
+  },
+  "expertise": {
+    "heading": "Robust, customizable *websites*",
+    "lead": "We create completely customizable, high-quality, and robust websites tailored to your needs. Combining innovation with functionality, we deliver seamless designs that elevate your brand and captivate your audience.",
+    "text": "With mastery in PHP, Joomla, Laravel, Drupal, Magento 1.x & 2.x, WordPress, eCommerce, and Python, we craft dynamic, scalable, and secure web solutions. Our expertise ensures seamless integration, high performance, and tailored development to meet the unique needs of every project.",
+    "items": [
+      "PHP",
+      "Laravel",
+      "WordPress",
+      "Magento 1.x",
+      "Magento 2.x",
+      "Drupal",
+      "Joomla",
+      "eCommerce",
+      "osCommerce",
+      "Zend Framework",
+      "Ruby on Rails",
+      "ZenCart",
+      "X-Cart",
+      "Python"
+    ]
+  },
+  "about": {
+    "heading": "We create unique *experiences*",
+    "lead": "We specialize in creating unique experiences that captivate and inspire. Our focus is on crafting moments that resonate deeply with your audience, blending creativity and innovation to leave a lasting impact.",
+    "image": "/images/office.webp",
+    "blocks": [
+      {
+        "title": "We create brand new corporate identities",
+        "text": "We specialize in creating brand-new corporate identities that leave a lasting impression. Our approach blends creativity, strategy, and innovation to design unique identities that reflect your company's values and vision. From compelling logos and cohesive color palettes to memorable typography and visual elements, we craft every detail to ensure your brand stands out."
+      },
+      {
+        "title": "We create unique experiences",
+        "text": "Whether through immersive designs, engaging interactions, or personalized solutions, we ensure every detail reflects your vision and values. By combining cutting-edge technology with a human-centered approach, we transform ordinary interactions into extraordinary journeys. Our goal is to build meaningful connections between your brand and its audience, delivering experiences that are not only memorable but also transformative."
+      }
+    ],
+    "values": [
+      {
+        "title": "Creative",
+        "text": "We deliver creative solutions that elevate your brand and inspire meaningful connections."
+      },
+      {
+        "title": "Innovative",
+        "text": "We deliver innovative solutions that elevate your brand and inspire meaningful connections."
+      },
+      {
+        "title": "Functional",
+        "text": "We deliver functional solutions that elevate your brand and inspire meaningful connections."
+      }
+    ],
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Years in business"
+      },
+      {
+        "value": "693+",
+        "label": "Happy clients"
+      },
+      {
+        "value": "49+",
+        "label": "Technical experts"
+      },
+      {
+        "value": "198+",
+        "label": "Apps delivered"
+      }
+    ],
+    "missionIntro": "Our mission at AliProgrammers is to revolutionize the digital landscape through innovative solutions. With a vision for technological excellence, we aim to empower businesses and inspire progress globally.",
+    "mission": "At AliProgrammers, our mission is to spearhead technological advancement with unwavering dedication. We strive to craft innovative solutions that transcend boundaries and empower businesses to thrive in the digital age. By leveraging cutting-edge technologies and fostering a culture of creativity and collaboration, we aim to deliver unparalleled value to our clients. Our mission is not just about writing code; it's about shaping the future of technology, driving change, and leaving a lasting impact on the world around us.",
+    "vision": "At AliProgrammers, our vision is to be at the forefront of technological innovation, setting new standards of excellence in the digital realm. We envision a future where our solutions empower businesses of all sizes to achieve their full potential and drive global progress. By constantly pushing boundaries, embracing emerging technologies, and fostering a culture of creativity and collaboration, we aspire to leave a lasting legacy of positive transformation in the ever-evolving landscape of technology. Our vision isn't just about what we can achieve today; it's about inspiring possibilities and shaping a brighter tomorrow for generations to come."
+  },
+  "team": {
+    "heading": "Meet *Aliprogrammers*",
+    "lead": "A dedicated team of tech enthusiasts, innovators, and problem solvers. We're passionate about coding, design, and delivering top-notch solutions. Let's collaborate and create wonders together!",
+    "members": [
+      {
+        "name": "Mustafa Ali",
+        "role": "Chief Executive Officer",
+        "photo": "/images/team-mustafa-ali.webp"
+      },
+      {
+        "name": "Haider Ali",
+        "role": "",
+        "photo": "/images/team-haider-ali.webp"
+      },
+      {
+        "name": "Ayaz Ahmed",
+        "role": "",
+        "photo": "/images/team-ayaz-ahmed.webp"
+      }
+    ]
+  },
+  "testimonials": {
+    "lead": "Our testimonials reflect the trust and satisfaction of our clients.",
+    "items": [
+      {
+        "name": "John Burt",
+        "role": "Client",
+        "photo": "/images/client-john-burt.webp",
+        "quote": "AliProgrammers surpassed expectations with their exceptional service and expertise. Highly recommended for outstanding software solutions and professionalism."
+      },
+      {
+        "name": "Gurjant Singh",
+        "role": "Client",
+        "photo": "/images/client-gurjant.webp",
+        "quote": "AliProgrammers delivered outstanding results, showcasing expertise and professionalism. Highly recommend their services for top-notch software solutions."
+      },
+      {
+        "name": "Smantha Ashly",
+        "role": "Client",
+        "photo": "",
+        "quote": "AliProgrammers provided excellent service and delivered beyond expectations. Highly recommend them for any software development needs."
+      }
+    ]
+  },
+  "portfolio": {
+    "heading": "Our product *gallery*",
+    "lead": "A selection of products and websites from our gallery.",
+    "items": [
+      {
+        "title": "LegAI Tech",
+        "kind": "Web application",
+        "summary": "Contract management dashboard: contracts in vault, outstanding tasks, active contracts and contract status comparison.",
+        "image": "/images/project-legaitech.webp",
+        "url": "https://legaitech.com"
+      },
+      {
+        "title": "GunMann",
+        "kind": "Website",
+        "summary": "An online gun resource with guides and reviews.",
+        "image": "/images/project-gunmann.webp",
+        "url": ""
+      },
+      {
+        "title": "Lead Prosper",
+        "kind": "Web application",
+        "summary": "Lead management dashboard with clients, campaigns, analytics and accounting.",
+        "image": "/images/project-lead-prosper.webp",
+        "url": ""
+      },
+      {
+        "title": "Faxdeck",
+        "kind": "Website",
+        "summary": "Send and receive faxes instantly from your phone, tablet or computer.",
+        "image": "/images/project-faxdeck.webp",
+        "url": ""
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Have a *question?*",
+    "lead": "Give us a call or drop by anytime, we endeavour to answer all enquiries within 24 hours on business days.",
+    "ctaHeading": "Let's convert your idea into *reality*",
+    "ctaText": "Let's transform your vision into a reality with innovative solutions that push boundaries. Together, we'll craft an exceptional experience that resonates and sets you apart in the digital world.",
+    "ctaButton": "Get a free quote",
+    "projectTypes": [
+      "Web design",
+      "Web development",
+      "App development",
+      "SEO / digital marketing",
+      "Medical billing",
+      "Maintenance"
+    ]
+  }
+}

@@ -1,14 +1,16 @@
 import Link from "next/link";
-import { nav, site } from "@/content/site";
+import type { Site } from "@/lib/content";
+import { nav } from "@/lib/nav";
+import { safeHref } from "@/lib/text";
 
-export default function Footer() {
+export default function Footer({ site }: { site: Site }) {
+  const { settings } = site;
+  const socials = settings.socials.filter((s) => safeHref(s.href));
   return (
     <footer className="footer">
       <div className="wrap">
         <div className="footer__top">
-          <p className="footer__lead">
-            Good software starts with a <em>conversation</em>.
-          </p>
+          <p className="footer__lead">{settings.description}</p>
           <div className="footer__cols">
             <div>
               <h2 className="label">Pages</h2>
@@ -21,24 +23,34 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h2 className="label">Elsewhere</h2>
+              <h2 className="label">Offices</h2>
               <ul>
-                {site.socials.map((s) => (
-                  <li key={s.label}>
-                    <a href={s.href}>{s.label} ↗</a>
+                {settings.addresses.map((a) => (
+                  <li key={a.label} className="footer__addr">
+                    <b>{a.label}</b>
+                    {a.address}
                   </li>
                 ))}
               </ul>
             </div>
             <div>
-              <h2 className="label">Write to us</h2>
+              <h2 className="label">Contact</h2>
               <ul>
+                {settings.phones.map((p) => (
+                  <li key={p}>
+                    <a href={`tel:${p.replace(/[^+\d]/g, "")}`}>{p}</a>
+                  </li>
+                ))}
                 <li>
-                  <a href={`mailto:${site.email}`}>{site.email}</a>
+                  <a href={`mailto:${settings.email}`}>{settings.email}</a>
                 </li>
-                <li>
-                  <Link href="/contact">Project form</Link>
-                </li>
+                {socials.map((s) => (
+                  <li key={s.label}>
+                    <a href={safeHref(s.href)} rel="noopener" target="_blank">
+                      {s.label} ↗
+                    </a>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
@@ -49,8 +61,7 @@ export default function Footer() {
           Ali<em>Programmers</em>
         </p>
         <div className="footer__base">
-          <span>© {site.name}</span>
-          <span>Designed and built in-house</span>
+          <span>© {settings.copyright}</span>
           <a href="#main">Back to top ↑</a>
         </div>
       </div>
