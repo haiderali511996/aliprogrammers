@@ -12,6 +12,8 @@ npm run dev
 
 Open http://localhost:3000. Production: `npm run build` then `npm start`.
 
+On cPanel ("Setup Node.js App"), use `server.js` as the application startup file.
+
 ## Admin panel
 
 Open `/admin`. It is switched off until a password is set:
